@@ -40,7 +40,7 @@ export default function InteractiveCityMap() {
       x: 50,
       y: 50,
       color: "#FF2A85",
-      desc: "Medicine AI • Object Detector • Bus Tracker • Music Factory"
+      desc: "KhataSetu • Sauda • Bus Tracker • Object Detector"
     },
     {
       id: "ABILITIES",

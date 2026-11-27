@@ -93,8 +93,19 @@ export default function MissionsSection({ onNotify }) {
 
               {/* Mission Card Bottom Actions */}
               <div className="mt-6 pt-4 border-t border-gray-800 flex items-center justify-between">
-                <div className="text-xs text-green-400 font-bold flex items-center space-x-1">
+                <div className="text-xs text-green-400 font-bold flex items-center space-x-3">
                   <span>STATUS: PASSED</span>
+                  {mission.liveDemo && (
+                    <a
+                      href={mission.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-cyan-300 hover:text-cyan-200 flex items-center space-x-1"
+                    >
+                      <span className="w-2 h-2 rounded-full bg-cyan-400 inline-block" />
+                      <span>LIVE</span>
+                    </a>
+                  )}
                 </div>
 
                 <button

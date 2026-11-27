@@ -155,6 +155,19 @@ export default function MissionModal({ mission, onClose }) {
                 <span>LIVE SYSTEM</span>
               </a>
             )}
+
+            {mission.extraLinks && mission.extraLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2.5 bg-gray-900 hover:bg-gray-800 border border-gray-700 hover:border-gray-500 text-white text-xs font-bold rounded-lg flex items-center space-x-2 transition-colors"
+              >
+                <ExternalLink size={15} />
+                <span>{link.label}</span>
+              </a>
+            ))}
           </div>
         </div>
 

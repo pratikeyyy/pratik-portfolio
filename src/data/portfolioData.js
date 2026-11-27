@@ -130,6 +130,10 @@ export const portfolioData = {
       ],
       github: "https://github.com/pratikeyyy/khatasetu",
       liveDemo: "https://pratikeyyy.github.io/khatasetu/",
+      extraLinks: [
+        { label: "BACKEND API", url: "https://khatasetu.onrender.com/" },
+        { label: "ANDROID APK", url: "https://github.com/pratikeyyy/khatasetu/releases/download/v1.0.0/app-release.apk" }
+      ],
       metrics: {
         ocr: "~20s OCR",
         auth: "JWT / bcrypt",
@@ -140,135 +144,101 @@ export const portfolioData = {
     {
       id: "mission-02",
       number: "MISSION 02",
-      title: "MEDICINE AI ASSISTANT",
-      tagline: "Multimodal Visual Healthcare Intelligence",
-      era: "GTA V AI INNOVATION",
-      eraBadge: "GENERATIVE AI",
+      title: "SAUDA",
+      tagline: "AI Shopping Agent — AgentX",
+      era: "GTA V AI AGENT",
+      eraBadge: "AI SHOPPING AGENT",
       status: "MISSION COMPLETE",
-      reward: "$250,000 • 5,000 RP",
-      location: "Los Santos Medical / Cloud AI Hub",
-      difficulty: "HARDCORE",
-      brief: "Engineer a production-ready AI healthcare visual analysis system capable of parsing medical prescriptions, identifying medicine packaging, and extracting precise dosage recommendations through multimodal vision reasoning.",
+      reward: "$450,000 • 9,000 RP",
+      location: "Los Santos Commerce / AgentX HQ",
+      difficulty: "MASTER",
+      brief: "An AI shopping agent that turns an incomplete request into a ranked recommendation: it parses what the user wants, infers preferences, discovers and ranks products, and recommends the top 3 with reasons. Built for Techfest IIT Bombay AgentX; measured eval beats the baseline 2.02x with 100% accuracy on 300 requests.",
       technologies: [
         "Python",
-        "Gradio",
-        "Google Gemini Vision AI",
-        "Hugging Face Spaces"
+        "FastAPI",
+        "Render"
       ],
       keyFeatures: [
-        "Multimodal prescription OCR & medicine visual inspection utilizing Google Gemini Vision AI models.",
-        "Zero-latency interactive web UI built with Gradio for intuitive patient interaction.",
-        "Cloud deployment on Hugging Face Spaces ensuring 24/7 global accessibility and scalable inference.",
-        "Automated dosage extraction, drug safety cross-checks, and formatted instruction briefs."
+        "Parses an incomplete shopping request ('mom ke liye gift 2000 ke andar'), infers preferences, and discovers + ranks products.",
+        "Transparent ranking with reasons — recommends the top 3 products and explains why each one fits.",
+        "Measured eval: 300 requests, score 40.32 vs baseline 20.0 (2.02x), accuracy 1.000, 0 wrong commits; 22/22 tests pass.",
+        "Live FastAPI service on Render with a working demo UI."
       ],
-      github: "https://github.com/pratikeyyy/AI-Medicine-Checker",
-      liveDemo: null,
+      github: "https://github.com/pratikeyyy/agentx-agentic-commerce",
+      liveDemo: "https://sauda-agentx.onrender.com",
       metrics: {
-        accuracy: "98.4%",
-        latency: "< 1.2s",
-        model: "Gemini Vision AI",
-        platform: "Hugging Face"
+        eval: "2.02x baseline",
+        accuracy: "100% (300 req)",
+        tests: "22/22 pass",
+        platform: "Render"
       }
     },
     {
       id: "mission-03",
       number: "MISSION 03",
-      title: "REAL-TIME OBJECT DETECTOR",
-      tagline: "High-Speed Neural Surveillance & Tracking",
-      era: "GTA IV COMPUTER VISION",
-      eraBadge: "VISION PIPELINE",
-      status: "MISSION COMPLETE",
-      reward: "$300,000 • 6,500 RP",
-      location: "Liberty City Security Terminal",
-      difficulty: "EXPERT",
-      brief: "Construct an ultra-fast real-time video detection and multi-object tracking pipeline combining state-of-the-art YOLOv8 neural network inference with ByteTrack associative tracking for seamless surveillance telemetry.",
-      technologies: [
-        "Python",
-        "YOLOv8",
-        "ByteTrack",
-        "OpenCV"
-      ],
-      keyFeatures: [
-        "Real-time multi-class object detection operating at 45+ FPS with sub-millisecond tensor processing.",
-        "ByteTrack algorithm integration for persistent unique ID assignment across complex occlusion paths.",
-        "Custom OpenCV visualization engine with dynamic trajectory trails and bounding-box telemetry.",
-        "Optimized for live camera streams, traffic monitoring, and prerecorded high-definition feeds."
-      ],
-      github: "https://github.com/pratikeyyy/Real-Time-Object-Detector",
-      liveDemo: null,
-      metrics: {
-        fps: "45+ FPS",
-        tracking: "ByteTrack Associative",
-        detector: "YOLOv8 Deep NN",
-        library: "OpenCV Core"
-      }
-    },
-    {
-      id: "mission-04",
-      number: "MISSION 04",
       title: "DELHI BUS TRACKER PRO",
-      tagline: "Live Transit Radar & WebSocket Fleet Sync",
+      tagline: "Delhi Transit Map & Route Search",
       era: "GTA SAN ANDREAS RADAR",
       eraBadge: "FULL STACK TRANSIT",
       status: "MISSION COMPLETE",
       reward: "$400,000 • 8,000 RP",
       location: "National Capital Region / Delhi Transit Grid",
       difficulty: "MASTER",
-      brief: "Architect a full-stack real-time public transit tracking system for the Delhi municipal bus network with live bidirectional WebSocket synchronization, geospatial telemetry, and route scheduling.",
+      brief: "A full-stack Delhi bus tracker with route search, an interactive map, and a Node.js backend. Live positions are simulated demo data (hardcoded buses), not real GPS — the site says so honestly.",
       technologies: [
         "HTML5",
         "CSS3",
         "JavaScript",
         "Node.js",
-        "MongoDB",
-        "WebSocket",
-        "REST APIs"
+        "Express"
       ],
       keyFeatures: [
-        "Live GPS vehicle coordinate streaming via low-latency bidirectional WebSocket connections.",
-        "Scalable Node.js & Express RESTful API backend handling concurrent fleet queries.",
-        "MongoDB database schema modeling routes, bus stops, timetables, and passenger metrics.",
-        "Interactive live map telemetry with dynamic arrival predictions and responsive mobile layout."
+        "Interactive map with route search across Delhi bus routes, stops, and timetables.",
+        "Node.js + Express backend serving the transit data, with a Render deploy config.",
+        "Live positions shown are simulated demo data (hardcoded buses) — clearly labelled on the site, not real GPS.",
+        "Deployed live on GitHub Pages with a clean, responsive mobile layout."
       ],
       github: "https://github.com/pratikeyyy/delhi-bus-tracker-pro",
-      liveDemo: null,
+      liveDemo: "https://pratikeyyy.github.io/delhi-bus-tracker-pro/",
       metrics: {
-        sync: "Live WebSocket",
-        database: "MongoDB Atlas",
+        data: "Simulated demo",
         backend: "Node.js Express",
+        deploy: "GitHub Pages",
         ui: "HTML5/CSS3/JS"
       }
     },
     {
-      id: "mission-05",
-      number: "MISSION 05",
-      title: "MUSIC FACTORY",
-      tagline: "80s Synthwave Audio Studio & Showcase",
-      era: "GTA VICE CITY SYNTH",
-      eraBadge: "FRONTEND STUDIO",
+      id: "mission-04",
+      number: "MISSION 04",
+      title: "REAL-TIME OBJECT DETECTOR",
+      tagline: "Pretrained YOLOv8n Detection Demo",
+      era: "GTA IV COMPUTER VISION",
+      eraBadge: "VISION DEMO",
       status: "MISSION COMPLETE",
-      reward: "$150,000 • 3,500 RP",
-      location: "Vice Beach Soundstage / Waveform Studio",
-      difficulty: "TACTICAL",
-      brief: "Design and implement a stylish, responsive audio production showcase platform for music producers, beat licensors, and audio engineering portfolios with modern interactive player components.",
+      reward: "$300,000 • 6,500 RP",
+      location: "Liberty City Security Terminal",
+      difficulty: "EXPERT",
+      brief: "A live web demo of pretrained YOLOv8n object detection: upload an image or a short video clip and get annotated detections with confidence scores. Pretrained on COCO (80 classes) — no custom helmet/PPE training, no custom dataset.",
       technologies: [
-        "HTML",
-        "CSS",
-        "Bootstrap 5"
+        "Python",
+        "YOLOv8",
+        "Gradio",
+        "OpenCV",
+        "Render"
       ],
       keyFeatures: [
-        "High-contrast dark studio aesthetics built with custom Bootstrap 5 grid systems and responsive components.",
-        "Interactive audio player user interface featuring track scrubbing, volume management, and playlist queues.",
-        "100% mobile-friendly responsive architecture optimized for all screen resolutions.",
-        "Semantic markup structure ensuring cross-browser reliability and smooth interaction."
+        "Upload an image and get annotated detections with bounding boxes, labels, and confidence scores (YOLOv8n, COCO 80 classes).",
+        "Short-video upload: sampled frames are annotated into a detection video.",
+        "Adjustable confidence threshold (default 0.3) with a live Gradio demo running on CPU on Render.",
+        "Pretrained demo only — no custom helmet/PPE training and no helmet dataset; the demo is honest about what the model does."
       ],
-      github: "https://github.com/pratikeyyy/MUSIC-FACTORYY",
-      liveDemo: null,
+      github: "https://github.com/pratikeyyy/Real-Time-Object-Detector",
+      liveDemo: "https://realtime-object-detector.onrender.com",
       metrics: {
-        framework: "Bootstrap 5",
-        responsive: "100% Mobile Ready",
-        styling: "Custom CSS3",
-        audioUI: "Interactive Player"
+        model: "YOLOv8n (COCO)",
+        mode: "Pretrained demo",
+        platform: "Render (CPU)",
+        ui: "Gradio"
       }
     }
   ],
