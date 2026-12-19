@@ -240,6 +240,43 @@ export const portfolioData = {
         platform: "Render (CPU)",
         ui: "Gradio"
       }
+    },,
+    {
+      id: "mission-05",
+      number: "MISSION 05",
+      title: "EDGEFORGE",
+      tagline: "ONNX Compression & Benchmark Tool",
+      era: "GTA V AI RESEARCH",
+      eraBadge: "EDGE AI RESEARCH",
+      status: "MISSION COMPLETE",
+      reward: "$350,000 • 8,000 RP",
+      location: "Edge Device Lab / ONNX Runtime",
+      difficulty: "MASTER",
+      brief: "Which AI model fits on your device? EdgeForge benchmarks ONNX classifiers on your hardware and selects the smallest, fastest or most accurate model that meets your limits — with measured accuracy, size and latency for every precision/pruning variant.",
+      technologies: [
+        "Python",
+        "PyTorch",
+        "ONNX Runtime",
+        "INT8 Quantization"
+      ],
+      keyFeatures: [
+        "Measured on 153 ant/bee photos: ResNet-18 static INT8 kept 147 correct answers and cut median CPU latency from 15.16 to 4.11 ms.",
+        "Same INT8 on MobileNetV3-Small dropped from 144 to 73 correct — compression can silently flip model decisions; linear-only quantization recovered the original count.",
+        "Live dashboard compares 11 model variants under an accuracy budget, with an error explorer showing every changed prediction.",
+        "Working paper, GPU replication notebook and recorded experiment data are in the repo — every number is measured, none invented."
+      ],
+      github: "https://github.com/pratikeyyy/EdgeForge",
+      liveDemo: "https://pratikeyyy.github.io/EdgeForge/",
+      extraLinks: [
+        { label: "WORKING PAPER", url: "https://github.com/pratikeyyy/EdgeForge/blob/main/research/EdgeForge-Study.pdf" },
+        { label: "VISION STUDY", url: "https://pratikeyyy.github.io/EdgeForge/vision.html" }
+      ],
+      metrics: {
+        resnet: "147/153 INT8",
+        latency: "15.16 → 4.11 ms",
+        variants: "11 models",
+        runtime: "ONNX Runtime"
+      }
     }
   ],
 
